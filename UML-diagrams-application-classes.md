@@ -1,0 +1,1 @@
+UML diagrams application classes
