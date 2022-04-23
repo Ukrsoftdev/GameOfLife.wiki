@@ -1,3 +1,4 @@
+# About Game
 ## Rules
 
 **At each step** in time, the following transitions occur:
